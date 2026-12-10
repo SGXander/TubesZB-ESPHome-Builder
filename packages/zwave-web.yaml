@@ -1,6 +1,6 @@
 # Branded frontend on the main address; the original interface remains at /esphome.
 external_components:
-  - source: github://tube0013/esphome-components@${tubeszb_components_ref}
+  - source: github://SGXander/esphome-components@${tubeszb_components_ref}
     components: [tubeszb_web]
     refresh: 2min
 
